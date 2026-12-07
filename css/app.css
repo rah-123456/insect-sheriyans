@@ -1,0 +1,134 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+html, body{
+height: 100%;
+width: 100%;
+}
+.right-panel {
+    margin-left: 70%;
+  color: #ffffff;
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.5rem;
+  max-width: 340px;
+}
+
+.right-panel h1 {
+  margin: 0;
+  font-family: "Georgia", "Times New Roman", serif;
+  font-size: clamp(2.25rem, 4vw, 3.25rem);
+  font-weight: 400;
+  line-height: 1.08;
+  letter-spacing: -0.01em;
+}
+
+/* Metadata block */
+.meta-details {
+  display: flex;
+  align-items: center;
+  gap: 1.35rem;
+  font-size: 0.85rem;
+  line-height: 1.35;
+}
+
+.specimen-diagram {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.45rem;
+  opacity: 0.9;
+  font-size: 0.8rem;
+}
+
+.meta-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  border-left: 1px solid rgba(255, 255, 255, 0.45);
+  padding-left: 1.35rem;
+}
+
+.meta-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+}
+
+.meta-item svg {
+  margin-top: 2px;
+  flex-shrink: 0;
+  opacity: 0.9;
+}
+
+.meta-item span {
+  opacity: 0.92;
+}
+
+/* Price */
+#price {
+  margin: 0.25rem 0 0;
+  font-size: 1.85rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+/* View options */
+.view-toggles {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.view-toggles i {
+  font-style: normal;
+  font-size: 0.875rem;
+  color: rgba(255, 255, 255, 0.9);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  cursor: pointer;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.view-toggles i::before {
+  content: "";
+  width: 24px;
+  height: 12px;
+  border-radius: 999px;
+  background-color: #ffffff;
+  flex-shrink: 0;
+}
+
+.view-toggles i:hover {
+  opacity: 1;
+  transform: translateX(2px);
+}
+
+/* Button */
+.right-panel button {
+  margin-top: 0.35rem;
+  padding: 0.85rem 2.25rem;
+  border: none;
+  border-radius: 8px;
+  background-color: #d8be98;
+  color: #2b2118;
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.right-panel button:hover {
+  background-color: #e3cca9;
+}
+
+.right-panel button:active {
+  transform: scale(0.98);
+}
